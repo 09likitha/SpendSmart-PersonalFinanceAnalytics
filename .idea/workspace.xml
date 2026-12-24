@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a4af1932-1b42-41d9-9de5-f627c4d12a93" name="Changes" comment="initial commit">
+    <list default="true" id="a4af1932-1b42-41d9-9de5-f627c4d12a93" name="Changes" comment="aplied pandas and numpy">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -36,23 +36,23 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.003545315687978" />
-      <entry key="MS500" value="1.3774842228642104" />
-      <entry key="S2" value="2.4748752857074523" />
-      <entry key="S5" value="3.206614927818829" />
-      <entry key="S10" value="3.5624401603196976" />
-      <entry key="S30" value="3.843800298785556" />
-      <entry key="S60" value="3.9205180885108835" />
-      <entry key="M2" value="3.959906469616528" />
-      <entry key="M5" value="3.9838770485767405" />
-      <entry key="M10" value="3.9919241902113924" />
-      <entry key="M15" value="3.994612935686988" />
-      <entry key="M30" value="3.997304870838037" />
-      <entry key="H1" value="3.9986520358964417" />
-      <entry key="H2" value="3.999325918033654" />
-      <entry key="H4" value="3.999662934033944" />
-      <entry key="D1" value="3.9999438188687853" />
-      <entry key="W1" value="3.9999919740391228" />
+      <entry key="MS100" value="1.0000239436068317" />
+      <entry key="MS500" value="1.1236694421772229" />
+      <entry key="S2" value="2.2911255923022202" />
+      <entry key="S5" value="4.675378277512179" />
+      <entry key="S10" value="6.863642883425696" />
+      <entry key="S30" value="9.30846037630356" />
+      <entry key="S60" value="10.10678013068824" />
+      <entry key="M2" value="10.540783989253812" />
+      <entry key="M5" value="10.81318726849828" />
+      <entry key="M10" value="10.906063924345515" />
+      <entry key="M15" value="10.937257585982913" />
+      <entry key="M30" value="10.968569447744768" />
+      <entry key="H1" value="10.984269856828881" />
+      <entry key="H2" value="10.992131207804738" />
+      <entry key="H4" value="10.996064673268382" />
+      <entry key="D1" value="10.999343982915782" />
+      <entry key="W1" value="10.999906280106726" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -74,23 +74,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.8738584597984158" />
-      <entry key="MS500" value="1.3449371209698942" />
-      <entry key="S2" value="2.4627796941523403" />
-      <entry key="S5" value="3.200710115764929" />
-      <entry key="S10" value="3.559226913829575" />
-      <entry key="S30" value="3.842660280856491" />
-      <entry key="S60" value="3.919938668672832" />
-      <entry key="M2" value="3.959614342850405" />
-      <entry key="M5" value="3.9837596094140157" />
-      <entry key="M10" value="3.991865371844203" />
-      <entry key="M15" value="3.9945737014369" />
-      <entry key="M30" value="3.9972852426970924" />
-      <entry key="H1" value="3.998642219069507" />
-      <entry key="H2" value="3.9993210089307594" />
-      <entry key="H4" value="3.999660479310101" />
-      <entry key="D1" value="3.9999434097241977" />
-      <entry key="W1" value="3.9999919155893098" />
+      <entry key="MS100" value="0.9460802987579086" />
+      <entry key="MS500" value="1.1112292145403544" />
+      <entry key="S2" value="2.282048998803056" />
+      <entry key="S5" value="4.663915119951372" />
+      <entry key="S10" value="6.8539468857457795" />
+      <entry key="S30" value="9.30372585686021" />
+      <entry key="S60" value="10.104166996973126" />
+      <entry key="M2" value="10.539410604273549" />
+      <entry key="M5" value="10.812621144095782" />
+      <entry key="M10" value="10.905778003729917" />
+      <entry key="M15" value="10.937066332263958" />
+      <entry key="M30" value="10.968473499696893" />
+      <entry key="H1" value="10.984221802281969" />
+      <entry key="H2" value="10.992107160372239" />
+      <entry key="H4" value="10.996052644508827" />
+      <entry key="D1" value="10.999341977421764" />
+      <entry key="W1" value="10.999905993590415" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -102,21 +102,52 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.main.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "master",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
+  <component name="RunManager">
+    <configuration name="main" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="SpendSmart-PersonalFinanceAnalytics" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/main.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.main" />
+      </list>
+    </recent_temporary>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -140,7 +171,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797933847447</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="aplied pandas and numpy">
+      <option name="closed" value="true" />
+      <created>1798090233016</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1798090233016</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -148,6 +187,7 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="initial commit" />
-    <option name="LAST_COMMIT_MESSAGE" value="initial commit" />
+    <MESSAGE value="aplied pandas and numpy" />
+    <option name="LAST_COMMIT_MESSAGE" value="aplied pandas and numpy" />
   </component>
 </project>
